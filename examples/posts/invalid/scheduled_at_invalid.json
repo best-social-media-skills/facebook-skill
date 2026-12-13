@@ -1,0 +1,9 @@
+{
+  "text": "Doors open at 9:00.",
+  "scheduled_at": "next Tuesday 9am",
+  "targets": [
+    {
+      "account_id": "acc_YOUR_ACCOUNT_ID"
+    }
+  ]
+}

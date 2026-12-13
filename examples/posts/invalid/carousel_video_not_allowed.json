@@ -1,0 +1,25 @@
+{
+  "text": "Saturday market, in photos and one clip.",
+  "media": [
+    {
+      "source_type": "media_id",
+      "source": "00000000-0000-4000-8000-000000000001",
+      "type": "image"
+    },
+    {
+      "source_type": "media_id",
+      "source": "00000000-0000-4000-8000-000000000002",
+      "type": "image"
+    },
+    {
+      "source_type": "media_id",
+      "source": "00000000-0000-4000-8000-000000000050",
+      "type": "video"
+    }
+  ],
+  "targets": [
+    {
+      "account_id": "acc_YOUR_ACCOUNT_ID"
+    }
+  ]
+}

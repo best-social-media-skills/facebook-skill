@@ -1,0 +1,540 @@
+{
+  "platform": "facebook",
+  "platform_name": "Facebook",
+  "source": {
+    "api": "GET /v1/posts/validate",
+    "fetched_at": "2026-12-13"
+  },
+  "constraints": {
+    "text": {
+      "max_length": 63206,
+      "counting_mode": "chars",
+      "max_hashtags": 0,
+      "max_mentions": 0
+    },
+    "media": {
+      "supported_image_types": [
+        "image/jpeg",
+        "image/png",
+        "image/gif",
+        "image/webp"
+      ],
+      "max_image_size_bytes": 10485760,
+      "supported_video_types": [
+        "video/mp4",
+        "video/quicktime",
+        "video/x-msvideo",
+        "video/x-ms-wmv"
+      ],
+      "max_video_size_bytes": 4294967296,
+      "max_video_duration_sec": 14400
+    },
+    "carousel": {
+      "supported": true,
+      "min_items": 2,
+      "max_items": 10,
+      "allow_video": false,
+      "images_only": true,
+      "photos_only": false
+    },
+    "scheduling": {
+      "supported": true,
+      "mode": "server_side"
+    },
+    "supports_platform_attachment_id": false,
+    "supports_mixed_media": false
+  },
+  "local": {
+    "crop_aspect_ratio": 0.8,
+    "formats": {
+      "reel": {
+        "when": {
+          "platform_data.content_type": "reel"
+        },
+        "media": {
+          "kind": "video",
+          "min": 1,
+          "max": 1
+        },
+        "crop_aspect_ratio": 0.5625
+      },
+      "story": {
+        "when": {
+          "platform_data.content_type": "stories"
+        },
+        "media": {
+          "min": 1,
+          "max": 1
+        },
+        "crop_aspect_ratio": 0.5625
+      },
+      "link_carousel": {
+        "when": {
+          "platform_data.child_attachments": "*"
+        },
+        "media": {
+          "max": 0
+        }
+      },
+      "album": {
+        "when": {
+          "media": {
+            "min": 2
+          }
+        },
+        "crop_aspect_ratio": 1
+      },
+      "photo": {
+        "when": {
+          "media": {
+            "kind": "image"
+          }
+        }
+      },
+      "video": {
+        "when": {
+          "media": {
+            "kind": "video"
+          }
+        }
+      },
+      "link": {
+        "when": {
+          "platform_data.link": "*",
+          "media": {
+            "max": 0
+          }
+        }
+      },
+      "text": {
+        "when": {
+          "media": {
+            "max": 0
+          }
+        }
+      }
+    },
+    "fields": {
+      "text": {
+        "when": {
+          "format": "story"
+        },
+        "ignored": true
+      },
+      "first_comment": {
+        "when": {
+          "format": "story"
+        },
+        "ignored": true
+      },
+      "platform_data.content_type": {
+        "type": "string",
+        "values": [
+          "reel",
+          "stories"
+        ]
+      },
+      "platform_data.link": [
+        {
+          "type": "string"
+        },
+        {
+          "when": {
+            "format": [
+              "reel",
+              "story",
+              "link_carousel",
+              "photo",
+              "video"
+            ]
+          },
+          "ignored": true
+        }
+      ],
+      "platform_data.cta_type": [
+        {
+          "type": "string",
+          "only": {
+            "platform_data.cta_link": "*"
+          }
+        },
+        {
+          "when": {
+            "format": [
+              "reel",
+              "story",
+              "photo",
+              "video"
+            ]
+          },
+          "ignored": true
+        }
+      ],
+      "platform_data.cta_link": [
+        {
+          "type": "string",
+          "only": {
+            "platform_data.cta_type": "*"
+          }
+        },
+        {
+          "when": {
+            "format": [
+              "reel",
+              "story",
+              "photo",
+              "video"
+            ]
+          },
+          "ignored": true
+        }
+      ],
+      "platform_data.child_attachments": [
+        {
+          "type": "array",
+          "max_items": 10
+        },
+        {
+          "when": {
+            "format": [
+              "reel",
+              "story",
+              "album",
+              "photo",
+              "video",
+              "link",
+              "text"
+            ]
+          },
+          "ignored": true
+        }
+      ],
+      "platform_data.multi_share_optimized": [
+        {
+          "type": "boolean"
+        },
+        {
+          "when": {
+            "format": [
+              "reel",
+              "story",
+              "album",
+              "photo",
+              "video",
+              "link",
+              "text"
+            ]
+          },
+          "ignored": true
+        }
+      ],
+      "platform_data.multi_share_end_card": [
+        {
+          "type": "boolean"
+        },
+        {
+          "when": {
+            "format": [
+              "reel",
+              "story",
+              "album",
+              "photo",
+              "video",
+              "link",
+              "text"
+            ]
+          },
+          "ignored": true
+        }
+      ],
+      "platform_data.title": [
+        {
+          "type": "string"
+        },
+        {
+          "when": {
+            "format": [
+              "story",
+              "link_carousel",
+              "album",
+              "photo",
+              "link",
+              "text"
+            ]
+          },
+          "ignored": true
+        }
+      ],
+      "platform_data.cover_url": [
+        {
+          "type": "string"
+        },
+        {
+          "when": {
+            "format": [
+              "story",
+              "link_carousel",
+              "album",
+              "photo",
+              "link",
+              "text"
+            ]
+          },
+          "ignored": true
+        }
+      ],
+      "platform_data.content_category": [
+        {
+          "type": "string",
+          "values": [
+            "BEAUTY_FASHION",
+            "BUSINESS",
+            "CARS_TRUCKS",
+            "COMEDY",
+            "CUTE_ANIMALS",
+            "ENTERTAINMENT",
+            "FAMILY",
+            "FOOD_HEALTH",
+            "HOME",
+            "LIFESTYLE",
+            "MUSIC",
+            "NEWS",
+            "POLITICS",
+            "SCIENCE",
+            "SPORTS",
+            "TECHNOLOGY",
+            "VIDEO_GAMING",
+            "OTHER"
+          ]
+        },
+        {
+          "when": {
+            "format": [
+              "reel",
+              "story",
+              "link_carousel",
+              "album",
+              "photo",
+              "link",
+              "text"
+            ]
+          },
+          "ignored": true
+        }
+      ],
+      "platform_data.content_tags": [
+        {
+          "type": "array"
+        },
+        {
+          "when": {
+            "format": [
+              "reel",
+              "story",
+              "link_carousel",
+              "album",
+              "photo",
+              "link",
+              "text"
+            ]
+          },
+          "ignored": true
+        }
+      ],
+      "platform_data.embeddable": [
+        {
+          "type": "boolean"
+        },
+        {
+          "when": {
+            "format": [
+              "reel",
+              "story",
+              "link_carousel",
+              "album",
+              "photo",
+              "link",
+              "text"
+            ]
+          },
+          "ignored": true
+        }
+      ],
+      "platform_data.secret": [
+        {
+          "type": "boolean"
+        },
+        {
+          "when": {
+            "format": [
+              "reel",
+              "story",
+              "link_carousel",
+              "album",
+              "photo",
+              "link",
+              "text"
+            ]
+          },
+          "ignored": true
+        }
+      ],
+      "platform_data.social_actions": [
+        {
+          "type": "boolean"
+        },
+        {
+          "when": {
+            "format": [
+              "reel",
+              "story",
+              "link_carousel",
+              "album",
+              "photo",
+              "link",
+              "text"
+            ]
+          },
+          "ignored": true
+        }
+      ],
+      "platform_data.alt_text": [
+        {
+          "type": "string"
+        },
+        {
+          "when": {
+            "format": [
+              "reel",
+              "story",
+              "link_carousel",
+              "album",
+              "video",
+              "link",
+              "text"
+            ]
+          },
+          "ignored": true
+        }
+      ],
+      "platform_data.no_story": [
+        {
+          "type": "boolean"
+        },
+        {
+          "when": {
+            "format": [
+              "reel",
+              "story",
+              "link_carousel",
+              "album",
+              "link",
+              "text"
+            ]
+          },
+          "ignored": true
+        }
+      ],
+      "platform_data.share_to_feed": [
+        {
+          "type": "boolean"
+        },
+        {
+          "when": {
+            "format": [
+              "story",
+              "link_carousel",
+              "album",
+              "photo",
+              "video",
+              "link",
+              "text"
+            ]
+          },
+          "ignored": true
+        }
+      ],
+      "platform_data.is_ai_generated": [
+        {
+          "type": "boolean"
+        },
+        {
+          "when": [
+            {
+              "format": [
+                "link_carousel",
+                "album",
+                "photo",
+                "video",
+                "link",
+                "text"
+              ]
+            },
+            {
+              "format": "story",
+              "media": {
+                "kind": "image"
+              }
+            }
+          ],
+          "ignored": true
+        }
+      ],
+      "platform_data.min_age": [
+        {
+          "type": "integer"
+        },
+        {
+          "when": {
+            "format": [
+              "reel",
+              "story"
+            ]
+          },
+          "ignored": true
+        }
+      ],
+      "platform_data.max_age": [
+        {
+          "type": "integer"
+        },
+        {
+          "when": {
+            "format": [
+              "reel",
+              "story"
+            ]
+          },
+          "ignored": true
+        }
+      ],
+      "platform_data.countries": [
+        {
+          "type": "array"
+        },
+        {
+          "when": {
+            "format": [
+              "reel",
+              "story"
+            ]
+          },
+          "ignored": true
+        }
+      ],
+      "platform_data.place": [
+        {
+          "type": "string"
+        },
+        {
+          "when": {
+            "format": [
+              "story"
+            ]
+          },
+          "ignored": true
+        }
+      ]
+    }
+  }
+}

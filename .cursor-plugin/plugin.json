@@ -1,0 +1,20 @@
+{
+  "name": "facebook-skill",
+  "version": "0.1.0",
+  "description": "Writes, checks offline, previews and publishes Facebook Page posts through SocialAPI: text, link, photo, album, video, Reel and Story.",
+  "author": {
+    "name": "SocialAPI"
+  },
+  "homepage": "https://github.com/best-social-media-skills/facebook-skill",
+  "repository": "https://github.com/best-social-media-skills/facebook-skill",
+  "license": "MIT",
+  "keywords": [
+    "social media",
+    "facebook",
+    "facebook page",
+    "reels",
+    "socialapi",
+    "publishing",
+    "scheduling"
+  ]
+}

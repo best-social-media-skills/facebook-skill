@@ -1,0 +1,65 @@
+{
+  "text": "Every stall of the Saturday market.",
+  "media": [
+    {
+      "source_type": "media_id",
+      "source": "00000000-0000-4000-8000-000000000001",
+      "type": "image"
+    },
+    {
+      "source_type": "media_id",
+      "source": "00000000-0000-4000-8000-000000000002",
+      "type": "image"
+    },
+    {
+      "source_type": "media_id",
+      "source": "00000000-0000-4000-8000-000000000003",
+      "type": "image"
+    },
+    {
+      "source_type": "media_id",
+      "source": "00000000-0000-4000-8000-000000000004",
+      "type": "image"
+    },
+    {
+      "source_type": "media_id",
+      "source": "00000000-0000-4000-8000-000000000005",
+      "type": "image"
+    },
+    {
+      "source_type": "media_id",
+      "source": "00000000-0000-4000-8000-000000000006",
+      "type": "image"
+    },
+    {
+      "source_type": "media_id",
+      "source": "00000000-0000-4000-8000-000000000007",
+      "type": "image"
+    },
+    {
+      "source_type": "media_id",
+      "source": "00000000-0000-4000-8000-000000000008",
+      "type": "image"
+    },
+    {
+      "source_type": "media_id",
+      "source": "00000000-0000-4000-8000-000000000009",
+      "type": "image"
+    },
+    {
+      "source_type": "media_id",
+      "source": "00000000-0000-4000-8000-000000000010",
+      "type": "image"
+    },
+    {
+      "source_type": "media_id",
+      "source": "00000000-0000-4000-8000-000000000011",
+      "type": "image"
+    }
+  ],
+  "targets": [
+    {
+      "account_id": "acc_YOUR_ACCOUNT_ID"
+    }
+  ]
+}

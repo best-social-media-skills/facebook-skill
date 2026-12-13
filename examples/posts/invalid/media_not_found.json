@@ -1,0 +1,14 @@
+{
+  "text": "A local photo that is not there.",
+  "media": [
+    {
+      "source_type": "url",
+      "source": "photos/missing.jpg"
+    }
+  ],
+  "targets": [
+    {
+      "account_id": "acc_YOUR_ACCOUNT_ID"
+    }
+  ]
+}

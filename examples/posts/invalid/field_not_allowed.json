@@ -1,0 +1,11 @@
+{
+  "text": "The spring collection is here.",
+  "targets": [
+    {
+      "account_id": "acc_YOUR_ACCOUNT_ID",
+      "platform_data": {
+        "cta_type": "SHOP_NOW"
+      }
+    }
+  ]
+}

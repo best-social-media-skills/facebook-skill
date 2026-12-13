@@ -1,0 +1,56 @@
+{
+  "text": "The whole catalog.",
+  "targets": [
+    {
+      "account_id": "acc_YOUR_ACCOUNT_ID",
+      "platform_data": {
+        "child_attachments": [
+          {
+            "link": "https://example.com/product-1",
+            "name": "Product 1"
+          },
+          {
+            "link": "https://example.com/product-2",
+            "name": "Product 2"
+          },
+          {
+            "link": "https://example.com/product-3",
+            "name": "Product 3"
+          },
+          {
+            "link": "https://example.com/product-4",
+            "name": "Product 4"
+          },
+          {
+            "link": "https://example.com/product-5",
+            "name": "Product 5"
+          },
+          {
+            "link": "https://example.com/product-6",
+            "name": "Product 6"
+          },
+          {
+            "link": "https://example.com/product-7",
+            "name": "Product 7"
+          },
+          {
+            "link": "https://example.com/product-8",
+            "name": "Product 8"
+          },
+          {
+            "link": "https://example.com/product-9",
+            "name": "Product 9"
+          },
+          {
+            "link": "https://example.com/product-10",
+            "name": "Product 10"
+          },
+          {
+            "link": "https://example.com/product-11",
+            "name": "Product 11"
+          }
+        ]
+      }
+    }
+  ]
+}

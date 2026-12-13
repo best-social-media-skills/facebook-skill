@@ -1,0 +1,10 @@
+{
+  "text": "Doors open at 9:00.",
+  "scheduled_at": "2030-01-08T09:00:00+01:00",
+  "queue_id": "default",
+  "targets": [
+    {
+      "account_id": "acc_YOUR_ACCOUNT_ID"
+    }
+  ]
+}

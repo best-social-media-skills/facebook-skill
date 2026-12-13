@@ -1,0 +1,14 @@
+{
+  "text": "The autumn menu is out: squash, chestnuts and an apple tart.\n\nWhich one are you trying first?",
+  "first_comment": "Tables for the weekend: 555 0142.",
+  "targets": [
+    {
+      "account_id": "acc_YOUR_ACCOUNT_ID",
+      "platform_data": {
+        "link": "https://example.com/menu",
+        "cta_type": "LEARN_MORE",
+        "cta_link": "https://example.com/menu"
+      }
+    }
+  ]
+}

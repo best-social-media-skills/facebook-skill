@@ -1,0 +1,23 @@
+{
+  "text": "How one deck oven bakes 60 loaves before sunrise.",
+  "media": [
+    {
+      "source_type": "media_id",
+      "source": "00000000-0000-4000-8000-000000000050",
+      "type": "video"
+    }
+  ],
+  "platform_data": {
+    "facebook": {
+      "title": "A night at the bakery",
+      "content_category": "FOOD_HEALTH",
+      "cover_url": "https://example.com/media/night-cover.jpg"
+    }
+  },
+  "scheduled_at": "2030-04-02T09:00:00+02:00",
+  "targets": [
+    {
+      "account_id": "acc_YOUR_ACCOUNT_ID"
+    }
+  ]
+}

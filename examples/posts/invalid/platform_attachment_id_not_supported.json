@@ -1,0 +1,15 @@
+{
+  "text": "The rye loaf is back on Saturday.",
+  "media": [
+    {
+      "source_type": "platform_attachment_id",
+      "source": "18234567890123456",
+      "type": "image"
+    }
+  ],
+  "targets": [
+    {
+      "account_id": "acc_YOUR_ACCOUNT_ID"
+    }
+  ]
+}

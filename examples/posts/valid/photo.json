@@ -1,0 +1,20 @@
+{
+  "text": "The rye loaf is back on Saturday.\n\nReply with a name and we keep one for you. #ryebread",
+  "media": [
+    {
+      "source_type": "media_id",
+      "source": "00000000-0000-4000-8000-000000000001",
+      "type": "image"
+    }
+  ],
+  "platform_data": {
+    "facebook": {
+      "alt_text": "A dark rye loaf cut in half on a floured board"
+    }
+  },
+  "targets": [
+    {
+      "account_id": "acc_YOUR_ACCOUNT_ID"
+    }
+  ]
+}

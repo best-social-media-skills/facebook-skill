@@ -1,0 +1,11 @@
+{
+  "text": "Open in France and Belgium.",
+  "targets": [
+    {
+      "account_id": "acc_YOUR_ACCOUNT_ID",
+      "platform_data": {
+        "countries": "FR, BE"
+      }
+    }
+  ]
+}

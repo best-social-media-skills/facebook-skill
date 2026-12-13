@@ -1,0 +1,10 @@
+/* A plain look for the preview: neutral colors, system fonts, the platform named in text, no logo. */
+:root {
+  --accent: #4a5568;
+  --bg: #ffffff;
+  --ink: #1f2328;
+  --muted: #636c76;
+  --line: #d8dee4;
+  --page: #eef0f2;
+}
+.post-head .logo { display: none; }

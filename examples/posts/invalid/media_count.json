@@ -1,0 +1,22 @@
+{
+  "media": [
+    {
+      "source_type": "media_id",
+      "source": "00000000-0000-4000-8000-000000000001",
+      "type": "image"
+    },
+    {
+      "source_type": "media_id",
+      "source": "00000000-0000-4000-8000-000000000002",
+      "type": "image"
+    }
+  ],
+  "targets": [
+    {
+      "account_id": "acc_YOUR_ACCOUNT_ID",
+      "platform_data": {
+        "content_type": "stories"
+      }
+    }
+  ]
+}

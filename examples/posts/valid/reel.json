@@ -1,0 +1,21 @@
+{
+  "text": "Shaping a sourdough in 20 seconds. #sourdough",
+  "media": [
+    {
+      "source_type": "media_id",
+      "source": "00000000-0000-4000-8000-000000000051",
+      "type": "video"
+    }
+  ],
+  "first_comment": "The full recipe is pinned on our Page.",
+  "targets": [
+    {
+      "account_id": "acc_YOUR_ACCOUNT_ID",
+      "platform_data": {
+        "content_type": "reel",
+        "title": "Shape a sourdough in 20 seconds",
+        "share_to_feed": true
+      }
+    }
+  ]
+}

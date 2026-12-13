@@ -1,0 +1,30 @@
+{
+  "text": "Three new pieces of furniture, each made to order.",
+  "platform_data": {
+    "facebook": {
+      "child_attachments": [
+        {
+          "link": "https://example.com/stool",
+          "name": "Oak stool",
+          "description": "Three legs, no screws"
+        },
+        {
+          "link": "https://example.com/bench",
+          "name": "Ash bench",
+          "description": "Seats two"
+        },
+        {
+          "link": "https://example.com/shelf",
+          "name": "Elm shelf",
+          "description": "One board, live edge"
+        }
+      ],
+      "multi_share_end_card": true
+    }
+  },
+  "targets": [
+    {
+      "account_id": "acc_YOUR_ACCOUNT_ID"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "text": "Saturday market, from the first crate to the last loaf.\n\nWere you there? Tag yourself.",
+  "media": [
+    {
+      "source_type": "media_id",
+      "source": "00000000-0000-4000-8000-000000000001",
+      "type": "image"
+    },
+    {
+      "source_type": "media_id",
+      "source": "00000000-0000-4000-8000-000000000002",
+      "type": "image"
+    },
+    {
+      "source_type": "media_id",
+      "source": "00000000-0000-4000-8000-000000000003",
+      "type": "image"
+    },
+    {
+      "source_type": "media_id",
+      "source": "00000000-0000-4000-8000-000000000004",
+      "type": "image"
+    }
+  ],
+  "queue_id": "default",
+  "targets": [
+    {
+      "account_id": "acc_YOUR_ACCOUNT_ID"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "facebook-skill",
+  "version": "0.1.0",
+  "description": "Writes, checks offline, previews and publishes Facebook Page posts through SocialAPI: text, link, photo, album, video, Reel and Story.",
+  "mcpServers": {
+    "socialapi": {
+      "httpUrl": "https://api.social-api.ai/mcp"
+    }
+  }
+}

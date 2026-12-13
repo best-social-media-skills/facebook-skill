@@ -1,0 +1,20 @@
+{
+  "name": "facebook-skill",
+  "interface": {
+    "displayName": "Facebook skill"
+  },
+  "plugins": [
+    {
+      "name": "facebook-skill",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
